@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Tinh gia sau khi giam %: biet khach tiet kiem bao nhieu va can giam bao nhieu % de ban dung gia muon ban" />
+    <title>Tinh Gia Khuyen Mai — Công cụ online miễn phí, riêng tư</title>
+  </head>
+  <body>
+    <div class="app">
+      <header class="hero">
+        <div class="hero-badge">🏷️</div>
+        <h1>Tính Giá Khuyến Mãi</h1>
+        <p class="hero-sub">Giảm 20% còn bao nhiêu? Muốn bán 199k thì cần giảm mấy phần trăm? Nhập một lần là ra hết.</p>
+        <span class="privacy">🔒 Chạy 100% trên trình duyệt — dữ liệu không rời máy bạn</span>
+      </header>
+      <main>
+      <section class="card">
+        <h2>Nhập giá</h2>
+        <div class="grid grid-2">
+          <div class="field"><label>Giá gốc (đ)</label><input type="number" id="base" value="299000" min="0" inputmode="numeric"></div>
+          <div class="field"><label>Giảm giá (%)</label><input type="number" id="pct" value="20" min="0" max="95" step="0.5"></div>
+          <div class="field"><label>Giảm thêm (đ)</label><input type="number" id="extra" value="0" min="0" inputmode="numeric"></div>
+          <div class="field"><label>Giá muốn bán (đ) — tính ngược</label><input type="number" id="target" placeholder="VD: 199000" min="0" inputmode="numeric"></div>
+        </div>
+        <div class="row">
+          <button class="btn sm" data-p="10">-10%</button>
+          <button class="btn sm" data-p="20">-20%</button>
+          <button class="btn sm" data-p="30">-30%</button>
+          <button class="btn sm" data-p="50">-50%</button>
+        </div>
+      </section>
+      <section class="card">
+        <h2>Kết quả</h2>
+        <div class="grid grid-3">
+          <div class="result"><div class="muted">Giá sau giảm</div><div class="result-big" id="final">—</div></div>
+          <div class="result"><div class="muted">Khách tiết kiệm</div><div class="result-big" id="save">—</div></div>
+          <div class="result"><div class="muted">Tổng giảm</div><div class="result-big" id="off">—</div></div>
+        </div>
+        <p class="muted" id="reverse" style="margin:14px 0 0"></p>
+      </section>
+      </main>
+      <footer>
+        <p>Làm bằng ❤️ · Riêng tư 100% · Miễn phí mãi mãi</p>
+        <p>☕ Donate: MB Bank <b>0374756847</b></p>
+      </footer>
+    </div>
+    <div id="toast" class="toast" role="status"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
