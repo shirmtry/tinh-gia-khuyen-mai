@@ -5,8 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Tinh gia sau khi giam %: biet khach tiet kiem bao nhieu va can giam bao nhieu % de ban dung gia muon ban" />
     <title>Tinh Gia Khuyen Mai — Công cụ online miễn phí, riêng tư</title>
+    <link data-trunk rel="css" href="src/style.css" />
+    <link data-trunk rel="rust" data-wasm-opt="0" />
   </head>
   <body>
+    <noscript>Hãy bật JavaScript để trình duyệt nạp WebAssembly.</noscript>
     <div class="app">
       <header class="hero">
         <div class="hero-badge">🏷️</div>
@@ -14,14 +17,14 @@
         <p class="hero-sub">Giảm 20% còn bao nhiêu? Muốn bán 199k thì cần giảm mấy phần trăm? Nhập một lần là ra hết.</p>
         <span class="privacy">🔒 Chạy 100% trên trình duyệt — dữ liệu không rời máy bạn</span>
       </header>
-      <main>
+      <main id="app">
       <section class="card">
         <h2>Nhập giá</h2>
         <div class="grid grid-2">
-          <div class="field"><label>Giá gốc (đ)</label><input type="number" id="base" value="299000" min="0" inputmode="numeric"></div>
-          <div class="field"><label>Giảm giá (%)</label><input type="number" id="pct" value="20" min="0" max="95" step="0.5"></div>
-          <div class="field"><label>Giảm thêm (đ)</label><input type="number" id="extra" value="0" min="0" inputmode="numeric"></div>
-          <div class="field"><label>Giá muốn bán (đ) — tính ngược</label><input type="number" id="target" placeholder="VD: 199000" min="0" inputmode="numeric"></div>
+          <div class="field"><label for="base">Giá gốc (đ)</label><input type="number" id="base" value="299000" min="0" inputmode="numeric"></div>
+          <div class="field"><label for="pct">Giảm giá (%)</label><input type="number" id="pct" value="20" min="0" max="95" step="0.5"></div>
+          <div class="field"><label for="extra">Giảm thêm (đ)</label><input type="number" id="extra" value="0" min="0" inputmode="numeric"></div>
+          <div class="field"><label for="target">Giá muốn bán (đ) — tính ngược</label><input type="number" id="target" placeholder="VD: 199000" min="0" inputmode="numeric"></div>
         </div>
         <div class="row">
           <button class="btn sm" data-p="10">-10%</button>
@@ -46,6 +49,5 @@
       </footer>
     </div>
     <div id="toast" class="toast" role="status"></div>
-    <script type="module" src="/src/main.js"></script>
   </body>
 </html>
